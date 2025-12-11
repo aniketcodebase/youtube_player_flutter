@@ -107,7 +107,7 @@ class _PlayPauseButtonState extends State<PlayPauseButton>
       );
     }
     if (_controller.value.hasError) return const SizedBox();
-    if (_playerState == PlayerState.ended && _controller.flags.replayableOnEnd == true) 
+    if (state == PlayerState.ended && _controller.flags.replayableOnEnd == true) 
       return Material(
           color: Colors.transparent,
           child: InkWell(
